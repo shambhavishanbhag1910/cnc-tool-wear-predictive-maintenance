@@ -1,14 +1,15 @@
 #### Practice Data science interview questions with 80 20 rule.
-'''
+```text
 Data set 1: tool wear dataset
 
 Business problem:
 
 During machining operations, cutting tools gradually wear out. Replacing a tool too early increases tooling cost. Replacing it too late can damage the component, reduce dimensional accuracy, affect surface finish, and cause production downtime.
 
-'''
+```
 Data set 2: Dynamic Surge Pricing & Demand Forecasting
-'''
+
+```text
 🛠️ The Implementation Blueprint
 
 1. Data Collection & Simulation (The 20% Effort)
@@ -35,3 +36,5 @@ Data set 2: Dynamic Surge Pricing & Demand Forecasting
 
 5. Explainability
     Implement SHAP (SHapley Additive exPlanations) or LIME.
+
+```
